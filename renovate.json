@@ -14,6 +14,9 @@
   "labels": [
     "dependencies"
   ],
+  "constraints": {
+    "npm": "^11.0.0"
+  },
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true
