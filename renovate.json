@@ -19,7 +19,8 @@
   },
   "lockFileMaintenance": {
     "enabled": true,
-    "automerge": true
+    "automerge": true,
+    "minimumReleaseAgeBehaviour": "timestamp-optional"
   },
   "packageRules": [
     {
@@ -43,6 +44,16 @@
         "dependencies",
         "major-update"
       ]
+    },
+    {
+      "description": "Renovate noch nicht auf npm 12: lehnt beim Neuaufbau der Lockfile ein Tailwind-Paket mit EALLOWREMOTE ab. Grenze anheben, sobald das behoben ist",
+      "matchDepTypes": [
+        "tool-constraint"
+      ],
+      "matchPackageNames": [
+        "npm"
+      ],
+      "allowedVersions": "<12"
     },
     {
       "description": "Digest-Pins und -Updates (neu gebautes Image, gleiche Version): ohne Wartezeit, automatisch nach grüner CI",
